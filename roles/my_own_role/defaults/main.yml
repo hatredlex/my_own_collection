@@ -1,0 +1,4 @@
+my_own_module_path: /tmp/my_own_module_demo.txt
+my_own_module_content: "Hello from collection role!\n"
+my_own_module_mode: "0644"
+my_own_module_create_dirs: true

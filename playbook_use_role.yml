@@ -1,0 +1,10 @@
+- name: Use role from collection
+  hosts: localhost
+  connection: local
+  gather_facts: false
+
+  roles:
+    - role: my_own_namespace.yandex_cloud_elk.my_own_role
+      vars:
+        my_own_module_path: /tmp/from_collection_role.txt
+        my_own_module_content: "It works from installed collection!\n"

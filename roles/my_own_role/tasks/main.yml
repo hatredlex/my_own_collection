@@ -1,0 +1,6 @@
+- name: Create file with my_own_module
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ my_own_module_path }}"
+    content: "{{ my_own_module_content }}"
+    mode: "{{ my_own_module_mode }}"
+    create_dirs: "{{ my_own_module_create_dirs }}"

@@ -20,6 +20,7 @@
   my_own_namespace.yandex_cloud_elk.my_own_module:
     path: /tmp/hello.txt
     content: "hello\n"
+```
 
 ### Роль my_own_role
 Defaults
@@ -35,12 +36,16 @@ Defaults
   gather_facts: false
   roles:
     - role: my_own_namespace.yandex_cloud_elk.my_own_role
+```
 
 ### Сборка
 ```bash
 ansible-galaxy collection build
+```
 
 ### Установка из архива
 ```bash
 ansible-galaxy collection install my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz
+```
 
+---
